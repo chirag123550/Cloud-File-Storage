@@ -1,6 +1,6 @@
 # ☁️Cloud File Storage System
 
-> 📂 A secure web-based application for uploading and managing files, developed for the CODSOFT Cloud Computing Internship — Task 1.
+> 📂 A secure web-based application for uploading and managing files
 
 ## 🚀 Live Demo
 
@@ -17,7 +17,7 @@
 - 🔒 Basic Access Control
 - 📱 Responsive Web Interface
 
-## 🎯 CODSOFT Task 1
+## 🎯 Task 1
 
 The task requires a cloud-based application for uploading and managing files, with secure upload/download/view/delete operations, file validation, basic access permissions, and cloud storage such as AWS S3, Azure Blob Storage, or Google Cloud Storage. Shareable download links are listed as a bonus feature. 
 
