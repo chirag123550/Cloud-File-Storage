@@ -102,15 +102,4 @@ http://127.0.0.1:5000/
 
 The official task specifies cloud storage such as AWS S3, Azure Blob Storage, or Google Cloud Storage. Configure the selected provider and credentials through environment variables for production deployment.
 
-## 🎓 Internship
 
-**CODSOFT Cloud Computing Internship**
-
-### Task 1 — Cloud File Storage System
-
-## 👨‍💻 Author
-
-**Goutham**  
-Computer Science Engineering — Data Science
-
-**Repository:** https://github.com/goutham2529/CODSOFT_TASK1
