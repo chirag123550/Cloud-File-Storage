@@ -2,9 +2,7 @@
 
 > 📂 A secure web-based application for uploading and managing files
 
-## 🚀 Live Demo
 
-🟡 **Live Demo: https://cloud-file-storage-goutham.onrender.com
 
 ## ✨ Key Features
 
